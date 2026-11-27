@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Budget 2026 Means for Canadian Companies | Northern Arc Public Affairs</title>
+  <meta name="description" content="Budget 2026 brings a $15 million capital gains exemption, a $930 million SR&amp;ED expansion to commercialisation, up to $2.7 billion for defence industrial priorities and $1 billion for the Strategic Response Fund. What it means for Canadian companies.">
+  <link rel="icon" type="image/webp" href="../images/favicon-96x96.webp">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Budget 2026 Means for Canadian Companies">
+  <meta property="og:description" content="Budget 2026 brings a $15 million capital gains exemption, a $930 million SR&amp;ED expansion to commercialisation, up to $2.7 billion for defence industrial priorities and $1 billion for the Strategic Response Fund. What it means for Canadian companies.">
+  <meta property="og:url" content="https://www.northernarc.ca/insights/budget-2026">
+  <meta property="og:image" content="https://www.northernarc.ca/images/insights/budget-2026.jpg">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* ── Article page styles (scoped) ── */
+    .article-hero {
+      margin-top: var(--header-h, 80px);
+      width: 100%;
+      height: clamp(240px, 38vw, 440px);
+      background-size: cover;
+      background-position: center center;
+      background-color: var(--sand, #f5f3ef);
+      border-bottom: 3px solid var(--accent);
+    }
+    .article { padding: 3rem 0 3.5rem; }
+    .article-back {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.75rem;
+      transition: color 0.2s ease;
+    }
+    .article-back:hover { color: var(--navy); }
+    .article-title {
+      font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+      line-height: 1.15;
+      color: var(--navy);
+      margin: 0.35rem 0 2.25rem;
+    }
+    .article-body p { font-size: 1.05rem; line-height: 1.9; margin-bottom: 1.5rem; color: var(--text-body); }
+    .article-body strong { color: var(--navy); }
+
+    /* ── Boxed PDF download card ── */
+    .pdf-card {
+      display:flex; align-items:center; gap:1rem;
+      margin-top:2.5rem; padding:1.1rem 1.4rem;
+      background:var(--sand, #f5f3ef);
+      border-left:3px solid var(--accent);
+      text-decoration:none; color:inherit;
+      transition:background 0.25s ease;
+    }
+    .pdf-card:hover { background:var(--sand-dark, #ebe8e2); }
+    .pdf-card-icon {
+      flex-shrink:0; width:36px; height:36px;
+      display:flex; align-items:center; justify-content:center;
+      background:var(--accent); border-radius:4px; color:#fff;
+    }
+    .pdf-card-icon svg { width:18px; height:18px; }
+    .pdf-card-body { flex:1; min-width:0; }
+    .pdf-card-title { font-size:0.95rem; font-weight:600; line-height:1.3; color:var(--navy); }
+    .pdf-card-meta { font-size:0.75rem; color:var(--muted, #5a6c7d); margin-top:0.2rem; text-transform:uppercase; letter-spacing:0.05em; }
+    .pdf-card-arrow { flex-shrink:0; width:18px; height:18px; color:var(--steel, #5a6c7d); transition:color 0.25s ease, transform 0.25s ease; }
+    .pdf-card:hover .pdf-card-arrow { color:var(--accent); transform:translateY(2px); }
+
+    /* ── Related ── */
+    .related { background:var(--sand, #f5f3ef); border-top:1px solid var(--border); padding:3.25rem 0 4rem; }
+    .related .container { max-width:840px; }
+    .related-head {
+      font-size:0.8rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;
+      color:var(--steel, #5a6c7d); margin-bottom:1.5rem;
+    }
+    .related-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1.5rem; }
+    @media (max-width:600px){ .related-grid{ grid-template-columns:1fr; } }
+    .rel-card {
+      display:flex; flex-direction:column; background:#fff;
+      border:1px solid var(--border, #ddd8d0); text-decoration:none; color:inherit;
+      transition:box-shadow 0.22s ease, transform 0.22s ease;
+    }
+    .rel-card:hover { box-shadow:0 6px 24px rgba(0,0,0,0.09); transform:translateY(-3px); }
+    .rel-thumb {
+      width:100%; aspect-ratio:16/9; background-size:cover; background-position:center;
+      background-color:#fff; position:relative;
+    }
+    .rel-thumb::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--accent); }
+    .rel-body { padding:1.05rem 1.15rem 1.25rem; display:flex; flex-direction:column; flex:1; }
+    .rel-cat { font-size:0.68rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:0.5rem; }
+    .rel-title { font-size:0.96rem; font-weight:700; line-height:1.45; color:var(--navy); margin:0 0 0.6rem; flex:1; }
+    .rel-meta { font-size:0.72rem; color:var(--steel, #5a6c7d); letter-spacing:0.03em; }
+    .article-title { margin-bottom: 1rem; }
+    .article-dek { font-size: 1.15rem; line-height: 1.6; color: var(--steel, #5a6c7d); margin: 0 0 2.25rem; }
+    .article-sub { font-size: 1.35rem; color: var(--navy); margin: 2.25rem 0 0.9rem; line-height: 1.3; }
+    .article-list { margin: 0 0 1.5rem 1.25rem; padding: 0; }
+    .article-list li { font-size: 1.05rem; line-height: 1.8; margin-bottom: 0.5rem; color: var(--text-body); padding-left: 0.25rem; }
+    .article-actions { margin: 0 0 1.5rem 1.25rem; padding: 0; }
+    .article-actions li { font-size: 1.05rem; line-height: 1.85; margin-bottom: 0.9rem; color: var(--text-body); padding-left: 0.25rem; }
+    .article-actions strong { color: var(--navy); }
+  </style>
+</head>
+<body>
+
+<header class="site-header site-header--solid">
+  <div class="header-inner">
+    <a href="../"><img src="../images/logo-black.svg" alt="Northern Arc" class="brand-logo brand-logo--dark"><img src="../images/logo-white.svg" alt="Northern Arc" class="brand-logo brand-logo--light"></a>
+    <nav><ul class="nav-links"><li><a href="../" class="nav-link">Home</a></li><li><a href="../services" class="nav-link">Services</a></li><li><a href="../about" class="nav-link">About</a></li><li><a href="../sectors" class="nav-link">Sectors</a></li><li><a href="../work" class="nav-link">Our Work</a></li><li><a href="../insights" class="nav-link">Insights</a></li><li><a href="../contact" class="nav-link">Contact</a></li><li><a href="../briefing" class="nav-cta">Request Your Briefing</a></li></ul></nav>
+    <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav"><a href="../">Home</a><a href="../services">Services</a><a href="../about">About</a><a href="../sectors">Sectors</a><a href="../work">Our Work</a><a href="../insights">Insights</a><a href="../contact">Contact</a><a href="../briefing" class="nav-cta">Request Your Briefing</a></div>
+</header>
+
+<!-- HERO -->
+<div class="article-hero" style="background-image:url('../images/insights/budget-2026.jpg');background-position:center 60%;" role="img" aria-label="The House of Commons chamber in the West Block, Ottawa"></div>
+
+<!-- ARTICLE -->
+<article class="article">
+  <div class="container">
+    <div class="post-content">
+      <a href="../insights" class="article-back">&larr; All Insights</a>
+      <span class="insight-cat">Tax and Investment Policy &middot; Kent Hehr &middot; November 2026</span>
+      <h1 class="article-title">$15 Million Tax-Free, $930 Million for SR&amp;ED and $2.7 Billion for Canada&#x27;s Defence Industry: What Budget 2026 Means for Canadian Companies</h1>
+      <div class="article-body reveal">
+      <p>On November 5, 2026, Finance Minister François-Philippe Champagne tabled Budget 2026, <em>Masters of our destiny</em>. For growing Canadian companies, it brings a set of new tax measures and funding commitments.</p>
+      <h2 class="article-sub">Canada Growth Incentive</h2>
+      <p>Budget 2026 proposes a new tax exemption on up to $15 million in capital gains, per individual and per business, on qualifying shares of Canadian-controlled private corporations.</p>
+      <p>To qualify, the company&rsquo;s combined assets, including related corporations, must be $100 million or less when the shares are issued. Shares must be issued for cash or for employment services on or after Budget Day and before 2037, and held for at least 36 months.</p>
+      <p>Consulting and professional practices, franchises, and businesses in agriculture, fishing, forestry, mining, finance, insurance, utilities, real estate, food and accommodation, arts, recreation and entertainment are excluded.</p>
+      <p>A second measure expands the small business rollover. For dispositions on or after January 1, 2027, investors would have the year of the sale plus three years to reinvest in another Canadian small business, or up to five years where a simple agreement for future equity (SAFE) is in place.</p>
+      <p>Together, the two measures provide $715 million in tax relief over four years. The Department of Finance estimates that a founder with a $15 million gain would keep nearly 96% of the value at exit, compared with 71% before the budget.</p>
+      <h2 class="article-sub">IRAP Clean Technology renewed</h2>
+      <p>The National Research Council&rsquo;s Industrial Research Assistance Program (IRAP) Clean Technology Initiative is renewed with $298 million over three years, starting in 2027-28.</p>
+      <p>The initiative helps small and medium-sized enterprises develop, demonstrate and commercialise clean technologies.</p>
+      <h2 class="article-sub">Defence Industrial Strategy: up to $2.7 billion</h2>
+      <p>Budget 2026 directs up to $2.7 billion over five years, starting in 2026-27 (on a cash basis), to priority measures under the Defence Industrial Strategy. The money comes from previously announced funding. It covers:</p>
+      <ul class="article-list">
+      <li><p>Phase 2 of the Canadian Quantum Champions Program</p></li>
+      <li><p>An expanded Launch the North initiative to build a sovereign, medium-lift space launch capability</p></li>
+      <li><p>The Canadian Space Agency&rsquo;s Space Technology Development Program</p></li>
+      <li><p>Extensions of BOREALIS, Defence Industry Assist, defence export promotion and the Regional Defence Investment Initiative</p></li>
+      <li><p>More money for the Canadian Defence Industry Resilience Program</p></li>
+      <li><p>Domestic production of nitrocellulose and high-grade ballistic steel</p></li>
+      <li><p>National Research Council drone innovation hubs and Department of National Defence competitions for uncrewed technologies</p></li>
+      </ul>
+      <h2 class="article-sub">SR&amp;ED expanded to commercialisation</h2>
+      <p>The budget commits $930 million over five years, and $235 million ongoing, to extend SR&amp;ED to the cost of bringing a product to market. Two kinds of cost would qualify:</p>
+      <ul class="article-list">
+      <li><p>Testing, validation and studies needed to obtain initial regulatory approval or certification</p></li>
+      <li><p>Registering and maintaining patents, plant breeders&rsquo; rights and copyrighted software developed through eligible SR&amp;ED projects</p></li>
+      </ul>
+      <p>The change applies to taxation years beginning on or after Budget Day, and the Canada Revenue Agency will issue sector-specific guidance.</p>
+      <h2 class="article-sub">Clean technology and clean electricity credits extended to 2040</h2>
+      <p>The Clean Technology and Clean Electricity investment tax credits would run to the end of 2040, with the Clean Technology credit stepping down to 15% in 2040 rather than 2034.</p>
+      <p>The Clean Electricity credit expands to the highest-voltage transmission lines within each province.</p>
+      <p>Ottawa will also consult over the next 60 days on a domestic content bonus of up to 10 percentage points on the Clean Technology credit and up to 5 percentage points on the Clean Electricity credit.</p>
+      <h2 class="article-sub">Exploration and helium</h2>
+      <p>The Mineral Exploration Tax Credit and Critical Mineral Exploration Tax Credit are extended to March 31, 2032, with antimony added to the critical minerals credit, for $956 million in support over five years.</p>
+      <p>Helium exploration and development costs will get the same tax treatment as conventional oil and gas.</p>
+      <h2 class="article-sub">Less paperwork for business</h2>
+      <p>For taxation years beginning on or after January 1, 2028, corporations would not need to pay tax in instalments unless they owe more than $7,500, up from $3,000.</p>
+      <p>Dividends paid by Canadian-controlled private corporations after Budget Day would be exempt from the taxable preferred share rules, and the budget opens a consultation on letting companies transfer current-year losses within wholly owned corporate groups.</p>
+      <h2 class="article-sub">Strategic Response Fund: $1 billion</h2>
+      <p>The budget proposes $1 billion over six years, starting in 2028-29, for the Strategic Response Fund (formerly the Strategic Innovation Fund). The money will back large-scale research, development and innovation projects in areas such as AI, agri-food, biomanufacturing and clean technology.</p>
+      <p>A further $300 million over three years, starting in 2028-29, and $200 million in future years would go through the Fund to build industrial capacity for modern methods of construction.</p>
+      <p>The government also intends to build competition considerations into federal business support programs, starting with the Strategic Response Fund.</p>
+      <h2 class="article-sub">What this means for your company</h2>
+      <p>Every one of these measures points the same way: build in Canada, keep the IP in Canada, and supply Canada&rsquo;s defence and energy needs from Canadian companies. Projects built around those goals will get the strongest support.</p>
+      <p>The tax measures apply to anyone who qualifies. The Strategic Response Fund, IRAP and the defence programs work differently: officials decide each file on its merits. Those decisions run through Innovation, Science and Economic Development Canada and the Minister of Industry&rsquo;s office, the National Research Council&rsquo;s IRAP advisors, and, on defence, the Department of National Defence and the Defence Investment Agency.</p>
+      <p>In our experience, the companies that get funded are the ones officials and ministers&rsquo; offices already understand before the money is committed.</p>
+      <p>Timing matters. These measures still need legislation, and the program rules are being written now through the 60-day domestic content consultation, the competition review starting with the Strategic Response Fund, and the design of the defence priority measures funded from 2026-27. Companies that engage now can help shape those rules.</p>
+      <p><em>Northern Arc works with Canadian companies at the ministerial, Regional Development Agency and PMO level. If you want to know where your company fits in Budget 2026 and how to position your file before the funds are committed, request your briefing and we will deliver it within 48 hours.</em></p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- RELATED -->
+<section class="related">
+  <div class="container">
+    <div class="related-head">More in Insights</div>
+    <div class="related-grid">
+        <a href="productivity-mega-deduction" class="rel-card">
+          <div class="rel-thumb" style="background-image:url('../images/insights/productivity-mega-deduction.jpg');"></div>
+          <div class="rel-body">
+            <span class="rel-cat">Tax and Investment Policy</span>
+            <p class="rel-title">Your Next Equipment Purchase Just Got Cheaper to Finance: What Ottawa&rsquo;s Mega Deduction Means for Your Business</p>
+            <div class="rel-meta">Kent Hehr &middot; October 2026</div>
+          </div>
+        </a>
+        <a href="bill-c40-defence-procurement" class="rel-card">
+          <div class="rel-thumb" style="background-image:url('../images/insights/bill-c40-defence-procurement.jpg');"></div>
+          <div class="rel-body">
+            <span class="rel-cat">Defence Industrial Policy</span>
+            <p class="rel-title">Bill C-40 Changes Who Ottawa Funds and How It Buys Defence. The Framework Is Being Built Right Now.</p>
+            <div class="rel-meta">Kent Hehr &middot; October 2026</div>
+          </div>
+        </a>
+    </div>
+  </div>
+</section>
+
+<section class="footer-cta">
+  <div class="container">
+    <h2>Ready to advance your government relations strategy?</h2>
+    <p>Northern Arc works with Canadian companies, associations, and organizations at every level of government. Request your briefing and we will deliver it within 48 hours.</p>
+    <a href="../briefing" class="btn btn--white btn--arrow">Request Your Briefing</a>
+  </div>
+</section>
+<footer class="site-footer"><p class="footer-tagline">Guiding your path through federal government relations.</p><p>&copy; 2026 Northern Arc Public Affairs Inc. All rights reserved. &middot; <a href="../image-credits" style="color:inherit;">Image credits</a></p></footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northern Arc Public Affairs</title>
+  <meta property="og:title" content="Northern Arc Public Affairs" />
+  <meta property="og:description" content="Former Cabinet. Former PMO. We help Canadian organizations advance their interests with elected officials and decision-makers at the federal, provincial, and municipal levels of government." />
+  <meta property="og:image" content="https://northernarc.ca/images/logo-white.png" />
+  <meta property="og:url" content="https://northernarc.ca/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/webp" href="images/favicon-96x96.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/grants.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header site-header--transparent">
+  <div class="header-inner">
+    <a href="./">
+      <img src="images/logo-white.svg" alt="Northern Arc" class="brand-logo brand-logo--light">
+      <img src="images/logo-black.svg" alt="Northern Arc" class="brand-logo brand-logo--dark">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="./" class="nav-link">Home</a></li>
+        <li><a href="services" class="nav-link">Services</a></li>
+        <li><a href="about" class="nav-link">About</a></li>
+        <li><a href="sectors" class="nav-link">Sectors</a></li>
+        <li><a href="work" class="nav-link">Our Work</a></li>
+        <li><a href="insights" class="nav-link">Insights</a></li>
+        <li><a href="contact" class="nav-link">Contact</a></li>
+        <li><a href="briefing" class="nav-cta">Request Your Briefing</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav">
+    <a href="./">Home</a>
+    <a href="services">Services</a>
+    <a href="about">About</a>
+    <a href="sectors">Sectors</a>
+    <a href="work">Our Work</a>
+    <a href="insights">Insights</a>
+    <a href="contact">Contact</a>
+    <a href="briefing" class="nav-cta">Request Your Briefing</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="images/0111.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>In government, politics drives policy, policy shapes programs, and programs define procurement opportunities.</h1>
+    <p class="hero-sub">At Northern Arc Public Affairs, our principal served as a federal Cabinet Minister and our managing partner brings nearly a decade of senior federal government experience. We help Canadian organizations advance their interests with elected officials and decision-makers at every level of government.</p>
+    <div class="hero-cta">
+      <a href="briefing" class="btn btn--white btn--arrow">Request Your Briefing</a>
+      <a href="#funding" class="btn btn--arrow" style="background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.75);margin:0.75rem 0 0 0.75rem;">Find Your Funding</a>
+    </div>
+  </div>
+</section>
+
+<!-- FEDERAL / PROVINCIAL FUNDING OPPORTUNITIES -->
+<div class="gf gf--embed" id="funding">
+  <!-- HERO + FINDER -->
+  <section class="gf-hero">
+    <div class="container gf-hero-grid">
+      <div class="gf-hero-copy">
+        <p class="section-label">Federal / Provincial Funding Opportunities</p>
+        <h2 class="gf-h">Find the government funding your company qualifies for.</h2>
+        <p class="gf-lede">Answer seven questions. See the federal and provincial programs that fit your business, an estimate of what you could stack, and what it takes to get your file in front of the people who decide.</p>
+        <form class="gf-scan" id="gf-scan" novalidate>
+          <div class="gf-scan-row">
+            <input type="text" id="gf-scan-url" inputmode="url" autocomplete="url" placeholder="yourcompany.ca" aria-label="Your company website" aria-describedby="gf-scan-note">
+            <button type="submit" class="btn btn--primary">Scan my company</button>
+          </div>
+          <input type="text" name="company_fax" class="gf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div id="gf-turnstile" class="gf-turnstile"></div>
+          <p class="gf-scan-note" id="gf-scan-note"></p>
+          <p class="gf-scan-msg" id="gf-scan-msg" role="status"></p>
+        </form>
+      </div>
+
+      <div class="gf-card" id="gf-finder" aria-live="polite">
+        <div class="gf-progress"><span id="gf-progress-bar"></span></div>
+        <div class="gf-step-meta"><span id="gf-step-num">Question 1 of 7</span><button type="button" class="gf-link" id="gf-back" hidden>Back</button></div>
+        <p class="gf-scan-found" id="gf-scan-found" hidden></p>
+        <div id="gf-step"></div>
+        <div class="gf-actions">
+          <button type="button" class="btn btn--primary btn--arrow" id="gf-next" disabled>Next</button>
+        </div>
+        <div class="gf-limit" id="gf-limit" hidden role="region" aria-labelledby="gf-limit-title">
+          <h3 id="gf-limit-title">You have used your free searches</h3>
+          <p id="gf-limit-text"></p>
+          <a href="briefing?source=grant-finder-limit" class="btn btn--primary btn--arrow" id="gf-limit-briefing">Get my free Briefing</a>
+          <a href="contact?source=grant-finder-limit" class="btn btn--outline" id="gf-limit-call">Talk to Kent or Abed</a>
+          <button type="button" class="gf-link" id="gf-limit-unlock" hidden>Unlock my full results instead</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="gf-results section" id="gf-results" hidden>
+    <div class="container">
+      <div class="gf-summary">
+        <div>
+          <p class="section-label">Your matches</p>
+          <h2 id="gf-summary-title">Programs matched to your company</h2>
+          <p id="gf-summary-sub" class="gf-muted"></p>
+        </div>
+        <div class="gf-total">
+          <span class="gf-total-label">Estimated stackable funding</span>
+          <span class="gf-total-num" id="gf-total">$0</span>
+          <span class="gf-total-note" id="gf-total-note">Grants, contributions and tax credits. Excludes loans.</span>
+        </div>
+      </div>
+
+      <div class="gf-ai" id="gf-ai" hidden></div>
+
+      <div class="gf-filters" role="group" aria-label="Filter results">
+        <button type="button" class="gf-chip is-on" data-filter="all">All</button>
+        <button type="button" class="gf-chip" data-filter="Federal">Federal</button>
+        <button type="button" class="gf-chip" data-filter="Provincial">Provincial</button>
+        <button type="button" class="gf-chip" data-filter="funding">Grants and credits</button>
+        <button type="button" class="gf-chip" data-filter="procurement">Sell to government</button>
+        <button type="button" class="gf-chip" data-filter="loan">Financing</button>
+      </div>
+
+      <div id="gf-list" class="gf-list"></div>
+
+      <!-- GATE -->
+      <div class="gf-gate" id="gf-gate">
+        <div class="gf-gate-inner">
+          <h3>Unlock your full list and funding plan</h3>
+          <p>See every program you matched, the order to pursue them in so they stack instead of cancelling each other out, and the notes our team uses when we take a file to Ottawa.</p>
+          <form id="gf-lead" class="gf-lead" novalidate>
+            <div class="gf-lead-grid">
+              <label>Full name<input name="name" autocomplete="name" required></label>
+              <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+              <label>Company<input name="company" autocomplete="organization" required></label>
+              <label><span>Phone <span class="gf-optional">(optional)</span></span><input name="phone" type="tel" autocomplete="tel"></label>
+            </div>
+            <label class="gf-consent"><input type="checkbox" name="consent" required> Northern Arc may contact me about my results. We never share your information.</label>
+            <input type="text" name="_gotcha" class="gf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn btn--primary btn--arrow">Show my full results</button>
+            <p class="gf-form-msg" id="gf-form-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- PLAN (unlocked) -->
+      <div class="gf-plan" id="gf-plan" hidden>
+        <p class="section-label">Your funding plan, first draft</p>
+        <h2>The order we would pursue these in</h2>
+        <ol id="gf-plan-list" class="gf-plan-list"></ol>
+        <p class="gf-muted gf-small">This is an automated first pass based on your answers. Your real target depends on project costs, timing and how government currently views your sector. That is what a Briefing works out.</p>
+      </div>
+
+      <!-- CONVERSION -->
+      <div class="gf-cta">
+        <div class="gf-cta-copy">
+          <h2>A list of programs is where most companies stop. It is where we start.</h2>
+          <p>A Minister responsible for a major fund sees far more credible projects than there is money to support. What separates a funded file from an unfunded one is whether the Minister's office already understands it, whether the department has assessed it favourably, and whether government sees the company as aligned with national priorities. That groundwork is our work.</p>
+          <ul class="gf-proof">
+            <li>Nearly $1 million non-repayable from Canada Economic Development for Quebec Regions for a Quebec social enterprise, which helped unlock provincial funding for the same project</li>
+            <li>Over $3 million in combined federal support across Prairie agri-food files</li>
+            <li>Business Scale-up and Productivity funding secured for an Alberta emergency response manufacturer</li>
+          </ul>
+        </div>
+        <div class="gf-cta-box">
+          <h3>Get your free Federal Opportunities Briefing</h3>
+          <p>We map your full funding and procurement landscape, calculate a realistic target and deliver it within 48 hours. No cost.</p>
+          <a href="briefing" class="btn btn--primary btn--arrow" id="gf-cta-briefing">Request your Briefing</a>
+          <a href="contact" class="btn btn--outline" id="gf-cta-call">Talk to Kent or Abed</a>
+          <button type="button" class="gf-link" id="gf-restart">Start over with different answers</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- HOW WE WORK -->
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">How We Work</span>
+      <h2 class="section-title">Three Integrated Workstreams</h2>
+      <p class="section-subtitle">Northern Arc provides strategic counsel and direct engagement across three integrated workstreams. Every engagement is built around a clear objective: ensuring that when our clients' priorities reach a decision point, the groundwork is already in place.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card reveal"><div class="how-number">01</div><h3>We Research</h3><p>We assess the policy and funding landscape for your organization: which programs apply, what the realistic opportunities are, and where the timing is right. You have a clear picture before we engage anyone on your behalf.</p></div>
+      <div class="how-card reveal"><div class="how-number">02</div><h3>We Engage</h3><p>We work directly with elected officials, senior public servants, and decision-makers at every level of government relevant to your file. Our principals have represented Canada's interests at the highest levels of government. We know how decisions are made because we have been part of making them.</p></div>
+      <div class="how-card reveal"><div class="how-number">03</div><h3>We Deliver</h3><p>We coordinate strategy, applications, and engagement with a consistent narrative. Each step reinforces the others and builds cumulative momentum toward the outcomes our clients are seeking.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS STRIP -->
+<div class="sectors-strip">
+  <div class="container">
+    <div class="sectors-flex">
+      <a href="sectors#tech" class="sector-tag">Technology &amp; AI</a>
+      <a href="sectors#defence" class="sector-tag">Defence &amp; Aerospace</a>
+      <a href="sectors#cleantech" class="sector-tag">Cleantech &amp; Net-Zero</a>
+      <a href="sectors#manufacturing" class="sector-tag">Advanced Manufacturing</a>
+      <a href="sectors#agrifood" class="sector-tag">Agri-Food</a>
+      <a href="sectors#indigenous" class="sector-tag">Indigenous Economic Development</a>
+    </div>
+  </div>
+</div>
+
+<!-- OUR TEAM -->
+<section class="section section--sand">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-label">Leadership</span>
+      <h2 class="section-title">Our Team</h2>
+    </div>
+    <div class="team-grid reveal">
+      <div class="team-card">
+        <img src="images/kent.jpg" alt="Hon. Kent Hehr" class="team-photo team-photo--kent">
+        <div class="team-info">
+          <h3>Hon. Kent Hehr, P.C., LL.B.</h3>
+          <div class="team-role">Principal <a href="https://www.linkedin.com/in/kenthehr" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.1c.7-1.2 2.4-2.4 4.9-2.4 5.2 0 6.1 3.4 6.1 7.8V24h-5V16.1c0-1.9 0-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3V24h-5V8z"/></svg></a></div>
+          <p class="team-bio">Kent Hehr is a former federal Cabinet Minister and the Principal of Northern Arc Public Affairs.
+          <br><br>He served as Minister of Sport and Persons with Disabilities and as Minister of Veterans Affairs and Associate Minister of National Defence. He sat at the Cabinet table where funding decisions are approved, policy directions are set, and departmental mandates are shaped. He understands, from direct experience, how Ministers evaluate priorities, how Deputy Ministers assess files, and how decisions are made at the highest levels of the federal government.
+          <br><br>Before entering federal politics, Kent served two terms (2008 to 2015) as a Member of the Legislative Assembly of Alberta, representing the riding of Calgary-Buffalo. He practised law in Calgary and holds a Bachelor of Laws from the University of Alberta.
+          <br><br>Kent is a member of the Privy Council of Canada (P.C.) and holds the designation Hon. Kent Hehr, P.C., LL.B. He is based in Calgary, Alberta.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <img src="images/abed.jpg" alt="Abed Harb" class="team-photo">
+        <div class="team-info">
+          <h3>Abed Harb</h3>
+          <div class="team-role">Managing Partner <a href="https://www.linkedin.com/in/abed-harb-4037468/" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.1c.7-1.2 2.4-2.4 4.9-2.4 5.2 0 6.1 3.4 6.1 7.8V24h-5V16.1c0-1.9 0-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3V24h-5V8z"/></svg></a></div>
+          <p class="team-bio">Abed Harb is the Managing Partner at Northern Arc Public Affairs.
+          <br><br>He spent almost a decade in the Government of Canada, serving as Director of Operations and Senior Advisor to multiple federal Ministers, and in the Ministers' Regional Office, the hub through which all federal ministerial offices, including the Prime Minister's Office, coordinate on priorities, stakeholder relationships, and the funding and regulatory decisions that shape outcomes for businesses and communities.
+          <br><br>Abed has directed Canada's delegations at G7, G20, and UNFAO forums.
+          <br><br>Before entering government, he worked as a Senior Business Development Analyst focused on mergers and acquisitions at a major Calgary-based pipeline company.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <img src="images/doug.jpg" alt="Doug Holt" class="team-photo">
+        <div class="team-info">
+          <h3>Doug Holt, MBA</h3>
+          <div class="team-role">Senior Advisor <a href="https://www.linkedin.com/in/douglas-w-holt/" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.1c.7-1.2 2.4-2.4 4.9-2.4 5.2 0 6.1 3.4 6.1 7.8V24h-5V16.1c0-1.9 0-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3V24h-5V8z"/></svg></a></div>
+          <p class="team-bio">Doug Holt, MBA, is a Senior Advisor to Northern Arc Public Affairs.
+          <br><br>He served as Associate Vice President at Alberta Innovates, where he oversaw innovation funding programs and worked with technology companies across Alberta navigating government funding and commercialization.
+          <br><br>Doug brings a distinctive combination of expertise: deep knowledge of Canadian federal and provincial funding programs alongside fluency in capital markets, debt structures, and how private financing interacts with government support. He provides strategic counsel on innovation funding, Alberta provincial programs, technology sector positioning, and the intersection of government funding with capital strategy. He is based in Alberta.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <img src="images/mark.jpg" alt="Mark Gilroy" class="team-photo">
+        <div class="team-info">
+          <h3>Mark Gilroy, CPA, MSc</h3>
+          <div class="team-role">Senior Advisor <a href="https://www.linkedin.com/in/gilroymark/" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.1c.7-1.2 2.4-2.4 4.9-2.4 5.2 0 6.1 3.4 6.1 7.8V24h-5V16.1c0-1.9 0-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.3V24h-5V8z"/></svg></a></div>
+          <p class="team-bio">Mark Gilroy, CPA, MSc, is a Senior Advisor to Northern Arc Public Affairs.
+          <br><br>Mark brings extensive, high-level strategic and operational experience spanning the oil and gas, mining, construction, manufacturing, and insurance sectors. His robust international background includes early service at the Canadian Embassy in Pakistan, as well as directing complex energy projects and navigating oil production sharing agreements across Yemen, Algeria, the North Sea, and South America.
+          <br><br>Mark provides a distinctive combination of expertise: a profound understanding of global resource markets and international agreements, paired with advanced proficiency in corporate finance, enterprise architecture, and data engineering. He provides strategic counsel on complex industrial operations, international joint ventures, and enterprise-level financial structuring to help businesses navigate highly regulated and asset-intensive industries. Mark is a CPA and holds a graduate degree from Northwestern University. He is based in Guelph, Ontario.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS PREVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-label">Intelligence</span>
+      <h2 class="section-title">Insights</h2>
+      <p class="section-subtitle centered">Policy intelligence and government relations analysis for Canadian organizations.</p>
+    </div>
+    <div class="insights-grid reveal">
+      <a href="insights/nato-innovation-fund" class="insight-card">
+        <div class="insight-body">
+          <span class="insight-cat">Defence Industrial Policy</span>
+          <h3>The Fine Print: Canada Just Bought Into NATO&rsquo;s &euro;1 Billion Venture Fund. Here Is Who It Actually Helps.</h3>
+          <p>Canada joined the NATO Innovation Fund with more than $100 million. It is a venture fund, not a grant program, and no one in Ottawa approves the cheque. The first Canadian investments are still ahead.</p>
+        </div>
+        <div class="insight-meta">Kent Hehr &middot; November 2026</div>
+      </a>
+      <a href="insights/canada-china-trade-deal" class="insight-card">
+        <div class="insight-body">
+          <span class="insight-cat">Trade and Tariffs</span>
+          <h3>Cutting Through: What Carney&rsquo;s China Deal Actually Changes for Canadian Business</h3>
+          <p>Canada and China extended their trade arrangement to December 2028 and widened it. The relief is granted tariff line by tariff line, and the decisions that matter are made below the leaders&rsquo; level.</p>
+        </div>
+        <div class="insight-meta">Kent Hehr &middot; November 2026</div>
+      </a>
+      <a href="insights/budget-2026-homelessness" class="insight-card">
+        <div class="insight-body">
+          <span class="insight-cat">Housing and Homelessness</span>
+          <h3>Ottawa&rsquo;s $29 Billion Plan to End Homelessness: Where Canadian Business Fits</h3>
+          <p>Budget 2026 commits $11.2 billion over four years and $17.8 billion after to end homelessness within a decade. Almost all of it is capital through Build Canada Homes, and the rules are being written now.</p>
+        </div>
+        <div class="insight-meta">Kent Hehr &middot; November 2026</div>
+      </a>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;" class="reveal">
+      <a href="insights" class="btn btn--outline btn--arrow">View All Insights</a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <video autoplay muted loop playsinline style="width:100%;max-width:740px;margin:0 auto;display:block;border-radius:var(--radius);box-shadow:0 10px 40px rgba(0,0,0,0.1);">
+        <source src="images/vid.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<section class="footer-cta">
+  <div class="container">
+    <h2>Ready to advance your government relations strategy?</h2>
+    <p>Northern Arc works with Canadian companies, associations, and organizations at every level of government. Request your briefing and we will deliver it within 48 hours.</p>
+    <a href="briefing" class="btn btn--white btn--arrow">Request Your Briefing</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p class="footer-tagline">Guiding your path through federal government relations.</p>
+  <p>&copy; 2026 Northern Arc Public Affairs Inc. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/grant-programs.js" defer></script>
+<script>
+  /* Funding finder: leads go to the /briefing Formspree form; the website scan runs at /api/scan with the key on the server. */
+  window.NAPA_GF_CONFIG = { formEndpoint: "https://formspree.io/f/mgopypdd", scanEndpoint: "/api/scan", turnstileSiteKey: "" };
+</script>
+<script src="js/grants.js" defer></script>
+</body>
+</html>

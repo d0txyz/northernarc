@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/grants", "destination": "/#funding", "permanent": true },
+    { "source": "/grants.html", "destination": "/#funding", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/insights", "destination": "/insights.html" }
+  ],
+  "functions": {
+    "api/scan.js": { "maxDuration": 30, "includeFiles": "api/_catalog.json" }
+  }
+}

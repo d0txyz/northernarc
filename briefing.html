@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Your Briefing</title>
+  <link rel="icon" type="image/webp" href="images/favicon-96x96.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header site-header--solid">
+  <div class="header-inner">
+    <a href="./"><img src="images/logo-black.svg" alt="Northern Arc" class="brand-logo brand-logo--dark"><img src="images/logo-white.svg" alt="Northern Arc" class="brand-logo brand-logo--light"></a>
+    <nav><ul class="nav-links"><li><a href="./" class="nav-link">Home</a></li><li><a href="services" class="nav-link">Services</a></li><li><a href="about" class="nav-link">About</a></li><li><a href="sectors" class="nav-link">Sectors</a></li><li><a href="work" class="nav-link">Our Work</a></li><li><a href="insights" class="nav-link">Insights</a></li><li><a href="contact" class="nav-link">Contact</a></li><li><a href="briefing" class="nav-cta">Request Your Briefing</a></li></ul></nav>
+    <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav"><a href="./">Home</a><a href="services">Services</a><a href="about">About</a><a href="sectors">Sectors</a><a href="work">Our Work</a><a href="insights">Insights</a><a href="contact">Contact</a><a href="briefing" class="nav-cta">Request Your Briefing</a></div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1>Request Your Federal and Provincial Opportunities Briefing</h1>
+    <p class="section-subtitle">Within 48 hours, Northern Arc will produce a detailed briefing note specific to your organization: every federal and provincial program you qualify for, a procurement analysis covering Crown contract and standing offer pathways, a calculated combined target in dollars, and a structured engagement roadmap. Your company. Your file. No generic overview.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container" style="max-width:740px;">
+    <div class="reveal">
+      <p style="font-size:1.05rem;line-height:1.9;color:var(--text-body);margin-bottom:2.5rem;">Northern Arc's Federal and Provincial Opportunities Briefing is produced specifically for your organization before any engagement begins. It covers every federal and provincial program you qualify for, a procurement analysis covering Crown contract pathways and standing offer eligibility, a calculated combined funding and procurement target, the elected officials and departments responsible for your file, and a structured 6 to 12 month engagement roadmap.</p>
+      <p style="font-size:1.05rem;line-height:1.9;color:var(--text-body);margin-bottom:2.5rem;">Submit the form below. Kent or Abed will review your submission personally and assign your file. Your Federal and Provincial Opportunities Briefing will be delivered within 48 hours.</p>
+    </div>
+
+    <form id="briefingForm" class="reveal" action="https://formspree.io/f/mgopypdd" method="POST" onsubmit="handleSubmit(event)">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" required>
+        </div>
+        <div class="form-group">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-group">
+          <label for="website">Company Website</label>
+          <input type="url" id="website" name="website" placeholder="https://...">
+        </div>
+        <div class="form-group form-group--full">
+          <label for="sector">Sector</label>
+          <select id="sector" name="sector" required>
+            <option value="" disabled selected>Select your sector</option>
+            <option value="Technology and AI">Technology and AI</option>
+            <option value="Defence and Aerospace">Defence and Aerospace</option>
+            <option value="Cleantech and Net-Zero">Cleantech and Net-Zero</option>
+            <option value="Advanced Manufacturing">Advanced Manufacturing</option>
+            <option value="Agri-Food">Agri-Food</option>
+            <option value="Indigenous Economic Development">Indigenous Economic Development</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group form-group--full">
+          <label for="description">Describe your organization in two sentences</label>
+          <textarea id="description" name="description" required></textarea>
+        </div>
+        <div class="form-group form-group--full">
+          <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">Request My Briefing</button>
+        </div>
+      </div>
+    </form>
+
+    <div id="confirmation" class="reveal" style="display:none;text-align:center;padding:3rem 0;">
+      <div style="width:60px;height:60px;border-radius:50%;background:var(--navy);display:inline-flex;align-items:center;justify-content:center;margin-bottom:1.5rem;">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h2 style="margin-bottom:1rem;">Briefing Request Received</h2>
+      <p style="font-size:1.05rem;max-width:500px;margin:0 auto;">Kent or Abed will review your submission personally and assign your file. Your Federal and Provincial Opportunities Briefing will be delivered within 48 hours.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer"><p class="footer-tagline">Guiding your path through federal government relations.</p><p>&copy; 2026 Northern Arc Public Affairs Inc. All rights reserved.</p></footer>
+
+<script src="js/main.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const form = document.getElementById('briefingForm');
+  const btn = form.querySelector('button[type="submit"]');
+  btn.textContent = 'Submitting...';
+  btn.disabled = true;
+
+  fetch('https://formspree.io/f/mgopypdd', {
+    method: 'POST',
+    body: new FormData(form),
+    headers: { 'Accept': 'application/json' }
+  }).then(response => {
+    if (response.ok) {
+      form.style.display = 'none';
+      const conf = document.getElementById('confirmation');
+      conf.style.display = 'block';
+      conf.classList.add('visible');
+      window.scrollTo({ top: conf.offsetTop - 120, behavior: 'smooth' });
+    } else {
+      btn.textContent = 'Request My Briefing';
+      btn.disabled = false;
+      alert('Something went wrong. Please try again or email abed@northernarc.ca directly.');
+    }
+  }).catch(() => {
+    btn.textContent = 'Request My Briefing';
+    btn.disabled = false;
+    alert('Something went wrong. Please try again or email abed@northernarc.ca directly.');
+  });
+}
+</script>
+</body>
+</html>

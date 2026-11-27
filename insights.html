@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights | Northern Arc Public Affairs</title>
+  <meta name="description" content="Policy intelligence and government relations analysis for Canadian organizations. Northern Arc insights on federal funding, procurement, and government strategy.">
+  <link rel="icon" type="image/webp" href="/images/favicon-96x96.webp">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    /* ── Insights index page styles ── */
+
+    .insights-masthead {
+      padding: 8.5rem 0 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .insights-masthead .container { max-width: 840px; }
+    .insights-masthead .section-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .insights-masthead h1 {
+      font-size: clamp(1.6rem, 3vw, 2rem);
+      font-weight: 700;
+      color: var(--navy, #0a1628);
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    /* ── Card grid ── */
+    .insights-index { padding: 2.5rem 0 4rem; }
+    .insights-index .container { max-width: 840px; }
+
+    .ins-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+    @media (max-width: 600px) {
+      .ins-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── Individual card ── */
+    .ins-card {
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border: 1px solid var(--border, #e8e4de);
+      text-decoration: none;
+      color: inherit;
+      transition: box-shadow 0.22s ease, transform 0.22s ease;
+    }
+    .ins-card:hover {
+      box-shadow: 0 6px 24px rgba(0,0,0,0.09);
+      transform: translateY(-3px);
+    }
+
+    /* Thumbnail: background-image approach so sand shows if image not yet uploaded */
+    .ins-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-size: cover;
+      background-position: center center;
+      background-color: var(--sand, #f8f6f1);
+      /* Subtle gradient overlay so card body reads cleanly */
+      position: relative;
+    }
+    /* Thin accent rule at top of each card image */
+    .ins-thumb::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+    }
+
+    .ins-body {
+      padding: 1.1rem 1.2rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .ins-cat {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.55rem;
+    }
+    .ins-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--navy, #0a1628);
+      margin: 0 0 0.65rem;
+      flex: 1;
+    }
+    .ins-meta {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.03em;
+    }
+    .ins-read {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .ins-read svg {
+      width: 12px;
+      height: 12px;
+      transition: transform 0.2s ease;
+    }
+    .ins-card:hover .ins-read svg {
+      transform: translateX(3px);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="site-header site-header--solid">
+  <div class="header-inner">
+    <a href="/"><img src="/images/logo-black.svg" alt="Northern Arc" class="brand-logo brand-logo--dark"><img src="/images/logo-white.svg" alt="Northern Arc" class="brand-logo brand-logo--light"></a>
+    <nav><ul class="nav-links"><li><a href="/" class="nav-link">Home</a></li><li><a href="/services" class="nav-link">Services</a></li><li><a href="/about" class="nav-link">About</a></li><li><a href="/sectors" class="nav-link">Sectors</a></li><li><a href="/work" class="nav-link">Our Work</a></li><li><a href="/insights" class="nav-link">Insights</a></li><li><a href="/contact" class="nav-link">Contact</a></li><li><a href="/briefing" class="nav-cta">Request Your Briefing</a></li></ul></nav>
+    <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav"><a href="/">Home</a><a href="/services">Services</a><a href="/about">About</a><a href="/sectors">Sectors</a><a href="/work">Our Work</a><a href="/insights">Insights</a><a href="/contact">Contact</a><a href="/briefing" class="nav-cta">Request Your Briefing</a></div>
+</header>
+
+<!-- MASTHEAD -->
+<div class="insights-masthead">
+  <div class="container">
+    <span class="section-label">Intelligence</span>
+    <h1>Insights</h1>
+  </div>
+</div>
+
+<!-- CARD GRID -->
+<section class="insights-index">
+  <div class="container">
+    <div class="ins-grid">
+
+      <!-- CARD: nato-innovation-fund -->
+      <a href="/insights/nato-innovation-fund" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/nato-innovation-fund.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Defence Industrial Policy</span>
+          <p class="ins-title">The Fine Print: Canada Just Bought Into NATO&rsquo;s &euro;1 Billion Venture Fund. Here Is Who It Actually Helps.</p>
+          <div class="ins-meta">Kent Hehr &middot; November 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: canada-china-trade-deal -->
+      <a href="/insights/canada-china-trade-deal" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/canada-china-trade-deal.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Trade and Tariffs</span>
+          <p class="ins-title">Cutting Through: What Carney’s China Deal Actually Changes for Canadian Business</p>
+          <div class="ins-meta">Kent Hehr &middot; November 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: budget-2026-homelessness -->
+      <a href="/insights/budget-2026-homelessness" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/budget-2026-homelessness.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Housing and Homelessness</span>
+          <p class="ins-title">Ottawa’s $29 Billion Plan to End Homelessness: Where Canadian Business Fits</p>
+          <div class="ins-meta">Kent Hehr &middot; November 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: budget-2026 -->
+      <a href="/insights/budget-2026" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/budget-2026.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Tax and Investment Policy</span>
+          <p class="ins-title">$15 Million Tax-Free, $930 Million for SR&amp;ED and $2.7 Billion for Canada&#x27;s Defence Industry: What Budget 2026 Means for Canadian Companies</p>
+          <div class="ins-meta">Kent Hehr &middot; November 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: agri-food-skills-southern-alberta -->
+      <a href="/insights/agri-food-skills-southern-alberta" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/agri-food-skills-southern-alberta.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Food Security and Agri-Food</span>
+          <p class="ins-title">Ottawa Just Funded the Workers. Now It Needs the Plants: What Southern Alberta Food Processors Must Do Before December 11</p>
+          <div class="ins-meta">Kent Hehr &middot; October 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: food-hub-program -->
+      <a href="/insights/food-hub-program" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/food-hub-program.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Food Security and Agri-Food</span>
+          <p class="ins-title">Your Competitors Could Get $25 Million From Ottawa to Build a Food Hub. Will You?</p>
+          <div class="ins-meta">Kent Hehr &middot; October 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: bill-c40-defence-procurement -->
+      <a href="/insights/bill-c40-defence-procurement" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/bill-c40-defence-procurement.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Defence Industrial Policy</span>
+          <p class="ins-title">Bill C-40 Changes Who Ottawa Funds and How It Buys Defence. The Framework Is Being Built Right Now.</p>
+          <div class="ins-meta">Kent Hehr &middot; October 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: productivity-mega-deduction -->
+      <a href="/insights/productivity-mega-deduction" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/productivity-mega-deduction.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Tax and Investment Policy</span>
+          <p class="ins-title">Your Next Equipment Purchase Just Got Cheaper to Finance: What Ottawa&#x27;s Mega Deduction Means for Your Business</p>
+          <div class="ins-meta">Kent Hehr &middot; October 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: mega-deduction-funding-strategy -->
+      <a href="/insights/mega-deduction-funding-strategy" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/mega-deduction-funding-strategy.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Tax and Investment Policy</span>
+          <p class="ins-title">How Canada&#x27;s New Productivity Mega Deduction Cuts the Cost of Your Next Investment, and Why Your Funding Strategy Matters Now</p>
+          <div class="ins-meta">Kent Hehr &middot; October 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: rtri-expansion -->
+      <a href="/insights/rtri-expansion" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/rtri-expansion.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Trade and Tariffs</span>
+          <p class="ins-title">Is Your Business Being Affected by Tariffs? Ottawa Tripled RTRI Funding to $3 Million and Added Liquidity Support</p>
+          <div class="ins-meta">Kent Hehr &middot; September 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: carney-tariff-response -->
+      <a href="/insights/carney-tariff-response" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/carney-tariff-response.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Trade and Tariffs</span>
+          <p class="ins-title">The Carney Tariff Response: What Canada's Answer to Trump's Trade War Means for Your Business, and Why Moving Now Matters</p>
+          <div class="ins-meta">Kent Hehr &middot; August 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: defence-drone-initiative -->
+      <a href="/insights/defence-drone-initiative" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/defence-drone-initiative.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Defence Industrial Policy</span>
+          <p class="ins-title">The Defence Drone Initiative: What It Means for Canadian Manufacturers, and Why August 14 Matters</p>
+          <div class="ins-meta">Kent Hehr &middot; July 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: nuclear-energy-strategy -->
+      <a href="/insights/nuclear-energy-strategy" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/nuclear-energy-strategy.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Nuclear Energy</span>
+          <p class="ins-title">Nuclear Energy Strategy for Canada</p>
+          <div class="ins-meta">Kent Hehr &middot; June 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: food-security -->
+      <a href="/insights/food-security" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/food-security.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Food Security and Agri-Food</span>
+          <p class="ins-title">$3.2 Billion for Food: What Canada's National Food Security Strategy Means for Agri-Food Companies</p>
+          <div class="ins-meta">Kent Hehr &middot; June 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: ai-for-all -->
+      <a href="/insights/ai-for-all" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/ai-for-all.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Technology and AI</span>
+          <p class="ins-title">AI for All: What Canada's New National AI Strategy Means for Canadian Companies</p>
+          <div class="ins-meta">Kent Hehr &middot; June 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: canada-strong-fund -->
+      <a href="/insights/canada-strong-fund" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/canada-strong-fund.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Critical Minerals and Nuclear Energy</span>
+          <p class="ins-title">Canada Strong Fund: $25 Billion and What It Means for Canadian Industry</p>
+          <div class="ins-meta">Kent Hehr &middot; May 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: municipal-infrastructure -->
+      <a href="/insights/municipal-infrastructure" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/municipal-infrastructure.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Municipal Infrastructure</span>
+          <p class="ins-title">$51 Billion in Federal Infrastructure and Your Municipality Is Not Positioned to Capture It</p>
+          <div class="ins-meta">Kent Hehr &middot; April 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: nfp-funding -->
+      <a href="/insights/nfp-funding" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/nfp-funding.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Not-for-Profit Funding</span>
+          <p class="ins-title">The Funding Gap Nobody Talks About: What Canadian NFPs Are Leaving on the Table</p>
+          <div class="ins-meta">Kent Hehr &middot; April 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: defence-industrial-strategy -->
+      <a href="/insights/defence-industrial-strategy" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/defence-industrial-strategy.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Defence Industrial Policy</span>
+          <p class="ins-title">What the Defence Industrial Strategy Actually Means for Canadian Manufacturers</p>
+          <div class="ins-meta">Kent Hehr &middot; March 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: federal-funding-gap -->
+      <a href="/insights/federal-funding-gap" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/federal-funding-gap.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Technology and AI</span>
+          <p class="ins-title">The Federal Funding Gap: Why Canadian Tech Companies Are Leaving $10 to $25 Million on the Table</p>
+          <div class="ins-meta">Kent Hehr &middot; March 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: buy-canadian -->
+      <a href="/insights/buy-canadian" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/buy-canadian.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Procurement</span>
+          <p class="ins-title">Buy Canadian Changes Everything for SMB Procurement. Here Is What Changes on June 15.</p>
+          <div class="ins-meta">Abed Harb &middot; March 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+      <!-- CARD: funding-decisions -->
+      <a href="/insights/funding-decisions" class="ins-card reveal">
+        <div class="ins-thumb" style="background-image: url('/images/insights/funding-decisions.jpg');"></div>
+        <div class="ins-body">
+          <span class="ins-cat">Government Relations</span>
+          <p class="ins-title">How Federal Funding Decisions Are Actually Made (And Why Your Application Is Not the Deciding Factor)</p>
+          <div class="ins-meta">Kent Hehr &middot; March 2026</div>
+          <span class="ins-read">Read <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg></span>
+        </div>
+      </a>
+
+    </div><!-- /ins-grid -->
+  </div><!-- /container -->
+</section>
+
+<!-- FOOTER CTA -->
+<section class="footer-cta">
+  <div class="container">
+    <h2>Ready to advance your government relations strategy?</h2>
+    <p>Northern Arc works with Canadian companies, associations, and organizations at every level of government. Request your briefing and we will deliver it within 48 hours.</p>
+    <a href="/briefing" class="btn btn--white btn--arrow">Request Your Briefing</a>
+  </div>
+</section>
+<footer class="site-footer"><p class="footer-tagline">Guiding your path through federal government relations.</p><p>&copy; 2026 Northern Arc Public Affairs Inc. All rights reserved. &middot; <a href="/image-credits" style="color:inherit;">Image credits</a></p></footer>
+<script src="/js/main.js"></script>
+</body>
+</html>
